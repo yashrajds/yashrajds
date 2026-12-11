@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#071916"/><stop offset=".55" stop-color="#0A2422"/><stop offset="1" stop-color="#102733"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B8F28B"/><stop offset="1" stop-color="#35D6B0"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78E9E0"/><stop offset="1" stop-color="#83B9FF"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#A9EBD6" stroke-opacity=".055"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="1280" height="360" rx="26" fill="url(#bg)"/><rect width="1280" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="180" cy="180" r="90" fill="#54DDB5" fill-opacity=".09" filter="url(#glow)"/>
+<g opacity=".95" stroke="url(#mint)" stroke-width="3" stroke-linecap="round">
+ <path d="M125 73C220 118 125 153 220 194C315 235 220 274 315 315"/><path d="M220 73C125 118 220 153 125 194C30 235 125 274 30 315"/>
+ <path d="M145 86L200 86M160 112L185 112M158 143L188 143M143 166L202 166M143 218L202 218M158 243L188 243M160 275L185 275M145 301L200 301"/>
+</g>
+<g stroke="url(#cyan)" stroke-width="2" opacity=".68" stroke-linecap="round">
+ <path d="M805 110C910 103 994 122 1085 165C1138 190 1182 212 1245 216"/>
+ <path d="M770 135C880 128 961 141 1052 177C1122 204 1175 235 1248 244"/>
+ <path d="M755 164C862 158 945 165 1030 193C1102 217 1170 261 1246 270"/>
+ <path d="M770 193C864 189 936 192 1012 213C1090 235 1164 284 1240 295"/>
+</g>
+<path d="M813 201C884 151 956 147 1034 176C1082 194 1124 217 1170 227C1123 237 1081 258 1034 276C956 305 884 300 813 249C858 246 900 239 942 225C900 211 858 204 813 201Z" fill="#77DDB8" fill-opacity=".1" stroke="#8BE8CF" stroke-opacity=".68" stroke-width="1.5"/>
+<path d="M942 225H1200" stroke="#B8F28B" stroke-opacity=".55" stroke-dasharray="4 9"/>
+<text x="366" y="100" fill="#9EE9CE" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">BIOLOGY × AERODYNAMICS</text>
+<text x="360" y="177" fill="#F2FAF4" font-family="Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">YASHRAJ</text>
+<text x="364" y="220" fill="#B5CFC7" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">ENGINEERING INSPIRED BY LIVING SYSTEMS</text>
+<rect x="364" y="252" width="194" height="1" fill="url(#mint)" opacity=".8"/>
+<text x="364" y="282" fill="#8FAFA5" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">SOFTWARE  /  FLIGHT  /  LIFE SCIENCE</text>
+<circle cx="1159" cy="80" r="3" fill="#B8F28B"/><circle cx="760" cy="267" r="2" fill="#78E9E0"/><circle cx="696" cy="95" r="2" fill="#B8F28B"/>
+</svg>
