@@ -1,29 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#071916"/><stop offset=".55" stop-color="#0A2422"/><stop offset="1" stop-color="#102733"/></linearGradient>
-  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B8F28B"/><stop offset="1" stop-color="#35D6B0"/></linearGradient>
-  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78E9E0"/><stop offset="1" stop-color="#83B9FF"/></linearGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#A9EBD6" stroke-opacity=".055"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
-</defs>
-<rect width="1280" height="360" rx="26" fill="url(#bg)"/><rect width="1280" height="360" rx="26" fill="url(#grid)"/>
-<circle cx="180" cy="180" r="90" fill="#54DDB5" fill-opacity=".09" filter="url(#glow)"/>
-<g opacity=".95" stroke="url(#mint)" stroke-width="3" stroke-linecap="round">
- <path d="M125 73C220 118 125 153 220 194C315 235 220 274 315 315"/><path d="M220 73C125 118 220 153 125 194C30 235 125 274 30 315"/>
- <path d="M145 86L200 86M160 112L185 112M158 143L188 143M143 166L202 166M143 218L202 218M158 243L188 243M160 275L185 275M145 301L200 301"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500">
+<rect width="1280" height="500" rx="4" fill="#F0E8D7"/>
+<path d="M22 22H1258V478H22Z" fill="none" stroke="#253239" stroke-width="1"/>
+<path d="M32 32H1248V468H32Z" fill="none" stroke="#253239" stroke-opacity=".18"/>
+<g stroke="#26343A" stroke-width="1" opacity=".55"><path d="M22 45h18M31 22v18M1240 22v18M1258 45h-18M22 455h18M31 478v-18M1240 478v-18M1258 455h-18"/></g>
+<g fill="#27383B" font-family="monospace" font-size="10" letter-spacing="2">
+ <text x="54" y="62">FIELD STUDY / 001</text><text x="1056" y="62">OBSERVATION SERIES</text>
 </g>
-<g stroke="url(#cyan)" stroke-width="2" opacity=".68" stroke-linecap="round">
- <path d="M805 110C910 103 994 122 1085 165C1138 190 1182 212 1245 216"/>
- <path d="M770 135C880 128 961 141 1052 177C1122 204 1175 235 1248 244"/>
- <path d="M755 164C862 158 945 165 1030 193C1102 217 1170 261 1246 270"/>
- <path d="M770 193C864 189 936 192 1012 213C1090 235 1164 284 1240 295"/>
+<path d="M54 83H1226" stroke="#26343A" stroke-opacity=".4"/>
+<g transform="translate(65 137)">
+ <text x="0" y="0" fill="#C94F38" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="3">ENGINEERING × NATURAL SYSTEMS</text>
+ <text x="-4" y="102" fill="#19282D" font-family="Georgia,serif" font-size="94" letter-spacing="-7">Yashraj</text>
+ <path d="M0 124H448" stroke="#C94F38" stroke-width="3"/>
+ <text x="0" y="164" fill="#27383B" font-family="monospace" font-size="15" letter-spacing="1">SYSTEMS, STUDIED IN MOTION.</text>
+ <text x="0" y="216" fill="#47585A" font-family="Georgia,serif" font-size="17">Computer science undergraduate · DYPSST ’28</text>
+ <text x="0" y="258" fill="#47585A" font-family="Georgia,serif" font-size="17">Software builder, drawn to the logic of life</text>
+ <text x="0" y="282" fill="#47585A" font-family="Georgia,serif" font-size="17">and the physics of flight.</text>
+ <g transform="translate(2 347)" font-family="monospace" font-size="10" letter-spacing="1.5" fill="#25383C">
+  <text x="0" y="0">BIOLOGY</text><circle cx="82" cy="-4" r="2.5" fill="#C94F38"/><text x="96" y="0">AERODYNAMICS</text><circle cx="229" cy="-4" r="2.5" fill="#C94F38"/><text x="244" y="0">SOFTWARE</text>
+ </g>
 </g>
-<path d="M813 201C884 151 956 147 1034 176C1082 194 1124 217 1170 227C1123 237 1081 258 1034 276C956 305 884 300 813 249C858 246 900 239 942 225C900 211 858 204 813 201Z" fill="#77DDB8" fill-opacity=".1" stroke="#8BE8CF" stroke-opacity=".68" stroke-width="1.5"/>
-<path d="M942 225H1200" stroke="#B8F28B" stroke-opacity=".55" stroke-dasharray="4 9"/>
-<text x="366" y="100" fill="#9EE9CE" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">BIOLOGY × AERODYNAMICS</text>
-<text x="360" y="177" fill="#F2FAF4" font-family="Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">YASHRAJ</text>
-<text x="364" y="220" fill="#B5CFC7" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">ENGINEERING INSPIRED BY LIVING SYSTEMS</text>
-<rect x="364" y="252" width="194" height="1" fill="url(#mint)" opacity=".8"/>
-<text x="364" y="282" fill="#8FAFA5" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">SOFTWARE  /  FLIGHT  /  LIFE SCIENCE</text>
-<circle cx="1159" cy="80" r="3" fill="#B8F28B"/><circle cx="760" cy="267" r="2" fill="#78E9E0"/><circle cx="696" cy="95" r="2" fill="#B8F28B"/>
+<!-- flow lines -->
+<g fill="none" stroke="#416985" stroke-width="1.4" opacity=".52">
+ <path d="M655 165C765 119 840 125 927 168C1005 207 1092 201 1216 150"/>
+ <path d="M642 193C765 156 835 158 919 194C1007 232 1100 223 1218 181"/>
+ <path d="M642 298C756 342 839 338 921 304C1007 270 1094 280 1218 330"/>
+ <path d="M655 326C763 375 840 372 929 331C1005 296 1093 303 1216 362"/>
+</g>
+<g fill="#C94F38" opacity=".78"><circle cx="1179" cy="163" r="2.5"/><circle cx="1140" cy="214" r="2"/><circle cx="1190" cy="347" r="2.5"/><circle cx="1095" cy="290" r="2"/></g>
+<!-- dragonfly wing specimen -->
+<g stroke="#263B45" stroke-width="1.15" stroke-linejoin="round">
+ <path d="M882 248C821 176 755 112 672 115C708 176 782 229 882 254Z" fill="#D9DED0" fill-opacity=".83"/>
+ <path d="M891 256C796 277 718 327 675 391C769 397 846 347 898 264Z" fill="#D9DED0" fill-opacity=".83"/>
+ <path d="M902 245C944 167 1016 110 1101 119C1071 181 1005 228 902 251Z" fill="#D9DED0" fill-opacity=".83"/>
+ <path d="M904 260C1003 274 1084 327 1129 385C1038 396 958 348 900 267Z" fill="#D9DED0" fill-opacity=".83"/>
+</g>
+<!-- wing venation -->
+<g fill="none" stroke="#54727A" stroke-width=".85" opacity=".95">
+ <path d="M883 248L681 119M877 246L722 121M868 243L763 125M856 239L805 135M842 234L846 157M827 228L880 179M809 223L791 144M789 216L753 137M766 207L718 130M740 194L690 122"/>
+ <path d="M891 259L681 389M881 264L720 382M868 270L758 375M853 277L805 359M838 283L849 331M821 291L878 310M800 300L792 345M778 312L751 357M751 328L710 375"/>
+ <path d="M900 248L1097 123M907 246L1060 124M917 242L1025 130M929 237L984 143M945 231L942 165M962 224L911 186M981 216L1001 144M1002 207L1038 134M1027 194L1072 127"/>
+ <path d="M901 260L1125 383M913 264L1085 378M928 269L1048 370M946 276L1000 354M963 283L960 330M981 290L918 312M1003 297L1012 342M1027 310L1060 357M1054 327L1102 372"/>
+ <path d="M883 248L891 256M898 247L904 260M681 119L722 121L718 130M681 389L720 382L710 375M1097 123L1060 124L1072 127M1125 383L1085 378L1102 372"/>
+</g>
+<!-- red leading edge and insect body -->
+<g fill="none" stroke="#C94F38" stroke-width="2.2">
+ <path d="M883 248C819 174 746 120 672 115"/><path d="M891 256C800 280 724 335 675 391"/>
+ <path d="M902 245C951 166 1027 117 1101 119"/><path d="M904 260C1003 274 1080 331 1129 385"/>
+</g>
+<g fill="#26343A">
+ <ellipse cx="884" cy="253" rx="8" ry="7"/><path d="M890 253C928 247 974 250 1025 256C1080 263 1127 261 1177 253L1179 260C1128 273 1080 274 1024 266C972 259 927 259 891 260Z"/>
+ <path d="M1174 256L1192 244L1184 260L1196 269Z"/>
+</g>
+<g fill="none" stroke="#26343A" stroke-width="1.2">
+ <path d="M882 248C870 232 860 224 850 219M881 250C864 244 852 241 841 244"/>
+</g>
+<circle cx="880" cy="250" r="2" fill="#C94F38"/>
+<!-- annotation callouts -->
+<g fill="none" stroke="#C94F38" stroke-width="1">
+ <path d="M753 138L716 102H672"/><path d="M1064 177L1137 113H1191"/>
+ <path d="M1073 332L1133 405H1190"/>
+</g>
+<g fill="#26343A" font-family="monospace" font-size="9" letter-spacing="1">
+ <text x="622" y="98">VENATION / LOAD PATH</text>
+ <text x="1095" y="102">LEADING EDGE</text>
+ <text x="1125" y="423">VORTEX / WAKE</text>
+ <text x="1070" y="447" fill="#C94F38">ANISOPTERA · 01</text>
+</g>
+<g fill="none" stroke="#26343A" stroke-width="1">
+ <circle cx="54" cy="444" r="7"/><path d="M54 432v24M42 444h24"/>
+ <circle cx="1226" cy="444" r="7"/><path d="M1226 432v24M1214 444h24"/>
+</g>
+<text x="75" y="448" fill="#536466" font-family="monospace" font-size="9" letter-spacing="1.5">FORM / FLOW / FUNCTION</text>
+<text x="1130" y="448" fill="#536466" font-family="monospace" font-size="9" letter-spacing="1">PLATE 001</text>
 </svg>
