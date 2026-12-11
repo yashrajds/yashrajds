@@ -38,13 +38,14 @@
  <path d="M957 197C955 174 992 169 994 191C996 204 986 210 988 220M963 198C962 183 986 180 988 194C990 203 981 208 981 217M970 197C969 192 977 189 980 195C983 202 975 207 976 214M951 193C950 168 977 157 997 171M950 204C953 218 961 226 968 230M1000 198C1000 211 995 220 990 226"/>
 </g>
 <!-- computing circuit -->
-<g fill="none" stroke="#83F2D0" stroke-width="1.2">
- <rect x="1117" y="175" width="38" height="38" rx="4"/>
- <path d="M1126 185H1147V203H1126ZM1131 190H1142M1131 195H1142M1131 200H1138"/>
- <path d="M1111 181H1117M1111 189H1117M1111 197H1117M1111 205H1117M1155 181H1161M1155 189H1161M1155 197H1161M1155 205H1161M1124 169V175M1132 169V175M1140 169V175M1148 169V175M1124 213V219M1132 213V219M1140 213V219M1148 213V219"/>
+<g fill="none" stroke="#83F2D0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M1121 207V180M1121 207H1153"/>
+ <path d="M1125 201L1133 194L1139 199L1150 184"/>
+ <circle cx="1133" cy="194" r="2" fill="#83F2D0"/><circle cx="1139" cy="199" r="2" fill="#83F2D0"/>
+ <path d="M1126 187H1130M1144 204H1148"/>
 </g>
 <g fill="#BDD0C8" font-family="monospace" font-size="8" letter-spacing="1.2" text-anchor="middle">
- <text x="650" y="254">AERO</text><text x="812" y="254">NEURO</text><text x="974" y="254">FORENSICS</text><text x="1136" y="254">COMPUTE</text>
+ <text x="650" y="254">AEROSPACE</text><text x="812" y="254">NEUROSCIENCE</text><text x="974" y="254">DIGITAL FORENSICS</text><text x="1136" y="254">DATA SCIENCE</text>
 </g>
 <g fill="#83F2D0"><circle cx="730" cy="194" r="2"/><circle cx="892" cy="194" r="2"/><circle cx="1054" cy="194" r="2"/></g>
 <path d="M56 286H1224" stroke="#83F2D0" stroke-opacity=".22"/>
