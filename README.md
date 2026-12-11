@@ -17,6 +17,10 @@ flowchart TD
     CS --> D["Data science<br/>machine learning · statistics · analytics"]
 ```
 
+## Original applied-computing lab
+
+I’m building small, inspectable programs to learn how computation travels across fields: [Applied CS Labs](https://github.com/yashrajds/applied-cs-labs). The first studies use a Fourier transform on synthetic neural signals, a two-body orbital model, SHA-256 evidence manifests, and ordinary least-squares regression. They are educational starting points, with assumptions and limits stated in the repo.
+
 ## Open-source study forks
 
 These are upstream projects I’ve forked as learning workspaces. Each fork links back to its original project and includes a `LEARNING_NOTES.md` with a proposed exploration path. The upstream code and contributions remain attributed to their maintainers.
