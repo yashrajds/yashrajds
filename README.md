@@ -17,16 +17,16 @@ flowchart TD
     CS --> D["Data science<br/>machine learning · statistics · analytics"]
 ```
 
-## Original applied-computing projects
+## Small learning projects
 
-I’m exploring how software and algorithms can model questions across scientific fields. These compact, independent studies are grouped in [Applied CS Labs](https://github.com/yashrajds/applied-cs-labs):
+I’m using short Python projects to learn how computation connects with other fields:
 
-- **Neuroscience:** [synthetic EEG band-power analysis](https://github.com/yashrajds/applied-cs-labs/tree/main/neuroscience) — Fourier analysis and signal processing.
-- **Aerospace:** [circular-orbit calculator](https://github.com/yashrajds/applied-cs-labs/tree/main/aerospace) — a first-order two-body model.
-- **Digital forensics:** [file-integrity manifest](https://github.com/yashrajds/applied-cs-labs/tree/main/forensics) — SHA-256 hashing and verification.
-- **Data science:** [linear-fit study](https://github.com/yashrajds/applied-cs-labs/tree/main/data-science) — ordinary least squares and residuals.
+- **Neuroscience:** [Spike Rate Starter](https://github.com/yashrajds/Spike-Rate-Starter) — calculate firing rates and time between example spikes.
+- **Car aerodynamics:** [Car Aero Calculator](https://github.com/yashrajds/Car-Aero-Calculator) — estimate drag force from speed and a few simple inputs.
+- **Digital forensics:** [File First Look](https://github.com/yashrajds/File-First-Look) — inspect a file’s size, signature guess, and SHA-256 fingerprint.
+- **Data science:** [CSV First Look](https://github.com/yashrajds/CSV-First-Look) — summarize columns from a small CSV using Python’s standard library.
 
-Each is a small learning project with its assumptions and limits documented.
+Each repo is a small learning exercise. The READMEs explain what I’m practicing, how to run it, and what the examples cannot tell us.
 
 ## Independent software work
 
