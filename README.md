@@ -17,18 +17,16 @@ flowchart TD
     CS --> D["Data science<br/>machine learning · statistics · analytics"]
 ```
 
-## Original applied-computing lab
+## Original applied-computing projects
 
-I’m building small, inspectable programs to learn how computation travels across fields: [Applied CS Labs](https://github.com/yashrajds/applied-cs-labs). The first studies use a Fourier transform on synthetic neural signals, a two-body orbital model, SHA-256 evidence manifests, and ordinary least-squares regression. They are educational starting points, with assumptions and limits stated in the repo.
+I’m exploring how software and algorithms can model questions across scientific fields. These compact, independent studies are grouped in [Applied CS Labs](https://github.com/yashrajds/applied-cs-labs):
 
-## Open-source study forks
+- **Neuroscience:** [synthetic EEG band-power analysis](https://github.com/yashrajds/applied-cs-labs/tree/main/neuroscience) — Fourier analysis and signal processing.
+- **Aerospace:** [circular-orbit calculator](https://github.com/yashrajds/applied-cs-labs/tree/main/aerospace) — a first-order two-body model.
+- **Digital forensics:** [file-integrity manifest](https://github.com/yashrajds/applied-cs-labs/tree/main/forensics) — SHA-256 hashing and verification.
+- **Data science:** [linear-fit study](https://github.com/yashrajds/applied-cs-labs/tree/main/data-science) — ordinary least squares and residuals.
 
-These are upstream projects I’ve forked as learning workspaces. Each fork links back to its original project and includes a `LEARNING_NOTES.md` with a proposed exploration path. The upstream code and contributions remain attributed to their maintainers.
-
-- **Neuroscience · brain-signal processing:** [MNE-Python fork](https://github.com/yashrajds/mne-python) · [upstream](https://github.com/mne-tools/mne-python)
-- **Aerospace · aircraft and mission modeling:** [NASA Aviary fork](https://github.com/yashrajds/Aviary) · [upstream](https://github.com/OpenMDAO/Aviary)
-- **Digital forensics · reverse engineering:** [Ghidra fork](https://github.com/yashrajds/ghidra) · [upstream](https://github.com/NationalSecurityAgency/ghidra)
-- **Data science · machine learning and statistics:** [scikit-learn fork](https://github.com/yashrajds/scikit-learn) · [upstream](https://github.com/scikit-learn/scikit-learn)
+Each is a small learning project with its assumptions and limits documented.
 
 ## Independent software work
 
